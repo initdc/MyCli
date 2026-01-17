@@ -1,0 +1,15 @@
+{
+  "originHash" : "cabc277f54577e09edf395c2cb2c39a0acdc41a124a3bd7849d202fcc2699aae",
+  "pins" : [
+    {
+      "identity" : "mylibrary",
+      "kind" : "remoteSourceControl",
+      "location" : "git@github.com:initdc/MyLibrary",
+      "state" : {
+        "branch" : "dev",
+        "revision" : "69b4edd56523d07b600ea0e6d1f4d6f3bfdb249f"
+      }
+    }
+  ],
+  "version" : 3
+}
